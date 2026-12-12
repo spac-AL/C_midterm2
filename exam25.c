@@ -27,7 +27,7 @@ int main(int argc , char** argv){
     lseek(fd,1,SEEK_SET);
     unsigned char res = bytes[0];
 
-    while( read(fd,&byte,sizeof(byte) > 0)){
+    while( read(fd,&byte,sizeof(byte)) > 0){
         res ^= byte;
     }
     printf("the result of xor for the whole file is:%u\n",res);
